@@ -1,0 +1,10 @@
+ivan.petrov@gmail.com
+anna.smirnova@yandex.ru
+sergey.ivanov@mail.ru
+test.user@yahoo.com
+maria.sidorova@outlook.com
+alex@proton.me
+olga@icloud.com
+user@github.com
+contact@wikipedia.org
+info@example.com

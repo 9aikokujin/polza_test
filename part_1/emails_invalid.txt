@@ -1,0 +1,12 @@
+user1@no-such-domain-001-example.com
+user2@invalid-domain-xyz-12345.net
+user3@missing-mailhost-abcdefgh.io
+user4@does-not-exist-2025.org
+user5@nonexistent-foo-bar-baz.co
+user6@never-registered-domain-777.info
+user7@fake-domain-qwerty-999.com
+user8@void-domain-asdfghjkl.biz
+user9@null-mail-domain-0001.site
+user10@not-a-real-domain-abc123.dev
+user11@no-such-domain.invalid
+user12@definitely-not-real.test
